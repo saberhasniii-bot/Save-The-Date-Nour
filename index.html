@@ -7,7 +7,7 @@
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
       const clonedDoc = document.cloneNode(true);
-      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      const injectedScripts = clonedDoc.querySelectorAll;
       injectedScripts.forEach(el => el.remove());
       window.parent.postMessage({
         type: 'inlineEdit',
